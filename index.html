@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Quest - Retro Platformer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">PIXEL <span>QUEST</span></div>
+      <div class="stats">
+        <div> SCORE <strong id="score">000000</strong></div>
+        <div> COINS <strong id="coins">00</strong></div>
+        <div> LIVES <strong id="lives">3</strong></div>
+        <div> TIME <strong id="time">120</strong></div>
+      </div>
+      <div class="actions">
+        <button id="soundBtn" type="button" aria-label="Toggle sound">♫ ON</button>
+        <button id="pauseBtn" type="button">PAUSE</button>
+      </div>
+    </header>
+
+    <section class="game-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Pixel Quest platform game"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <p class="eyebrow">A RETRO PLATFORM ADVENTURE</p>
+          <h1 id="overlayTitle">PIXEL QUEST</h1>
+          <p id="overlayText">Run, jump, collect coins and reach the flag!</p>
+          <button id="startBtn" class="primary">START GAME</button>
+          <p class="help">Move: ← → or A / D &nbsp; • &nbsp; Jump: SPACE / ↑ / W</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="mobile-controls">
+      <button id="leftBtn" aria-label="Move left">◀</button>
+      <button id="jumpBtn" aria-label="Jump">▲</button>
+      <button id="rightBtn" aria-label="Move right">▶</button>
+    </div>
+    <footer>Collect coins • Stomp the slimes • Reach the flag to finish each level</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

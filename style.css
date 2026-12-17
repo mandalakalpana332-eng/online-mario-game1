@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700;800&display=swap');
+
+:root { color-scheme: dark; --ink:#f7f3dc; --gold:#ffd34e; --panel:#18233b; }
+* { box-sizing:border-box; }
+body {
+  margin:0; min-height:100vh; display:flex; justify-content:center; align-items:center;
+  padding:22px; background:radial-gradient(circle at 50% 0%, #314f78, #10182b 70%);
+  color:var(--ink); font-family:Inter, sans-serif;
+}
+.app { width:min(1120px,100%); }
+.topbar {
+  display:flex; align-items:center; justify-content:space-between; gap:18px; flex-wrap:wrap;
+  padding:14px 18px; background:#111a2d; border:2px solid #526987;
+  border-bottom:0; border-radius:14px 14px 0 0; box-shadow:0 12px 35px #0005;
+}
+.brand { font:16px 'Press Start 2P', monospace; color:#fff; white-space:nowrap; }
+.brand span { color:var(--gold); }
+.stats { display:flex; gap:clamp(10px,2.3vw,28px); flex-wrap:wrap; font:9px 'Press Start 2P',monospace; color:#a9bdd5; }
+.stats strong { display:block; color:#fff; font:14px 'Press Start 2P',monospace; margin-top:8px; }
+.actions { display:flex; gap:8px; }
+button { cursor:pointer; color:#fff; background:#283b59; border:2px solid #6b86a8; border-radius:8px; padding:10px 13px; font-weight:800; letter-spacing:.05em; }
+button:hover { filter:brightness(1.2); transform:translateY(-1px); }
+.game-wrap { position:relative; overflow:hidden; border:2px solid #526987; background:#7bd4f5; box-shadow:0 18px 45px #0007; }
+canvas { display:block; width:100%; height:auto; image-rendering:pixelated; }
+.overlay {
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  padding:18px; background:#091326b8; backdrop-filter:blur(3px);
+}
+.overlay.hidden { display:none; }
+.panel { width:min(560px,100%); text-align:center; padding:34px 26px; background:#18233bf2; border:3px solid #e9bd50; border-radius:14px; box-shadow:0 12px 0 #09101d; }
+.eyebrow { color:#ffd34e; font:9px 'Press Start 2P',monospace; line-height:1.8; }
+h1 { margin:18px 0; color:#fff; font:clamp(20px,4vw,34px) 'Press Start 2P',monospace; line-height:1.5; text-shadow:4px 4px #b44c45; }
+#overlayText { color:#c8d8e9; line-height:1.7; }
+.primary { margin:16px 0 8px; padding:15px 22px; color:#17213a; background:#ffd34e; border:0; box-shadow:0 5px 0 #bd812e; font:12px 'Press Start 2P',monospace; }
+.help { margin:20px 0 0; color:#9eb3cc; font-size:12px; line-height:1.8; }
+.mobile-controls { display:none; justify-content:center; gap:18px; padding:14px; }
+.mobile-controls button { width:68px; height:56px; font-size:22px; touch-action:none; }
+footer { text-align:center; color:#9eb3cc; padding:16px 8px; font-size:12px; }
+@media (max-width:650px) {
+  body { padding:8px; align-items:flex-start; }
+  .topbar { justify-content:center; padding:12px 8px; }
+  .brand { width:100%; text-align:center; font-size:13px; }
+  .stats { justify-content:center; font-size:7px; gap:12px; }
+  .stats strong { font-size:11px; }
+  .mobile-controls { display:flex; }
+  .help { font-size:10px; }
+}
